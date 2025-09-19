@@ -1,0 +1,5 @@
+if game.PlaceId == 114478751418135 then
+    loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/58d26a30237cdd08fc63372109e161d6.lua"))()
+else
+    game:GetService("Players").LocalPlayer:Kick("Unsupported game")
+end
